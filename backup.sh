@@ -101,6 +101,7 @@ FILES_TO_BACKUP=(
     "/usr/local/bin/1panel-agent"
     "/usr/local/bin/1panel-core"
     "/usr/local/bin/1pctl"
+    "/usr/local/bin/docker-update.sh"
     "/usr/bin/1panel"
     "/usr/bin/1panel-agent"
     "/usr/bin/1panel-core"
