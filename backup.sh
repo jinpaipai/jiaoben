@@ -63,6 +63,7 @@ FILES_TO_BACKUP=(
     "/usr/bin/gost"
     "/usr/local/s-ui"
     "/etc/gost"
+    "/opt/videogametrackarr"
     "/opt/komari"
     "/opt/2fauth"
     "/etc/wireguard"
