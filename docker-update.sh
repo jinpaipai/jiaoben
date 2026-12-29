@@ -19,6 +19,7 @@ PROJECTS=(
     "/opt/hermes"
     "/opt/speedtest"
     "/opt/srs"
+    "/opt/videogametrackarr"
 )
 
 # 遍历更新
