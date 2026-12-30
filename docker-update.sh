@@ -11,6 +11,7 @@ PROJECTS=(
     "/opt/2fauth"
     "/opt/Rewards"
     "/opt/teamspeak"
+    "/opt/music"
     "/opt/ms365"
     "/opt/rustdesk"
     "/opt/rewards-dashboard"
