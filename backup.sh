@@ -169,6 +169,7 @@ EXCLUDES=(
     "/opt/1panel/resource/apps/remote"
     "/opt/1panel/apps/openresty/openresty/log"
     "/opt/1panel/apps/openresty/openresty/build/tmp"
+    "/opt/music/venv"
 )
 
 EXCLUDE_PARAMS=()
